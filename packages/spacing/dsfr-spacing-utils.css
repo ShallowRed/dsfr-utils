@@ -1,0 +1,1680 @@
+/**
+ * DSFR Spacing Utilities
+ * 
+ * Utility classes that apply DSFR spacing tokens while resetting
+ * default margins and paddings on child elements (headings, paragraphs, etc.)
+ * 
+ * This allows for accurate spacing from mockups without DSFR's default
+ * typography margins interfering.
+ * 
+ * Usage:
+ *   <div class="flex fr-gap-2w"> <!-- note: flex not included in utility -->
+ *     <h1>Heading</h1>  <!-- margin reset -->
+ *     <p>Content</p>     <!-- margin reset -->
+ *   </div>
+ * 
+ * Responsive usage:
+ *   <div class="flex fr-gap-2w fr-gap-md-4w">
+ *     <!-- 2v spacing on mobile, 4v from md breakpoint -->
+ *   </div>
+ */
+.fr-gap-0 {
+  gap: 0;
+}
+
+.fr-gap-0-5v {
+  gap: 0.125rem;
+}
+
+.fr-gap-1v {
+  gap: 0.25rem;
+}
+
+.fr-gap-1-5v {
+  gap: 0.375rem;
+}
+
+.fr-gap-2v {
+  gap: 0.5rem;
+}
+
+.fr-gap-1w {
+  gap: 0.5rem;
+}
+
+.fr-gap-3v {
+  gap: 0.75rem;
+}
+
+.fr-gap-4v {
+  gap: 1rem;
+}
+
+.fr-gap-2w {
+  gap: 1rem;
+}
+
+.fr-gap-5v {
+  gap: 1.25rem;
+}
+
+.fr-gap-6v {
+  gap: 1.5rem;
+}
+
+.fr-gap-3w {
+  gap: 1.5rem;
+}
+
+.fr-gap-7v {
+  gap: 1.75rem;
+}
+
+.fr-gap-8v {
+  gap: 2rem;
+}
+
+.fr-gap-4w {
+  gap: 2rem;
+}
+
+.fr-gap-9v {
+  gap: 2.25rem;
+}
+
+.fr-gap-10v {
+  gap: 2.5rem;
+}
+
+.fr-gap-5w {
+  gap: 2.5rem;
+}
+
+.fr-gap-11v {
+  gap: 2.75rem;
+}
+
+.fr-gap-12v {
+  gap: 3rem;
+}
+
+.fr-gap-6w {
+  gap: 3rem;
+}
+
+.fr-gap-13v {
+  gap: 3.25rem;
+}
+
+.fr-gap-14v {
+  gap: 3.5rem;
+}
+
+.fr-gap-7w {
+  gap: 3.5rem;
+}
+
+.fr-gap-15v {
+  gap: 3.75rem;
+}
+
+.fr-gap-16v {
+  gap: 4rem;
+}
+
+.fr-gap-8w {
+  gap: 4rem;
+}
+
+.fr-gap-17v {
+  gap: 4.25rem;
+}
+
+.fr-gap-18v {
+  gap: 4.5rem;
+}
+
+.fr-gap-9w {
+  gap: 4.5rem;
+}
+
+.fr-gap-19v {
+  gap: 4.75rem;
+}
+
+.fr-gap-20v {
+  gap: 5rem;
+}
+
+.fr-gap-10w {
+  gap: 5rem;
+}
+
+.fr-gap-21v {
+  gap: 5.25rem;
+}
+
+.fr-gap-22v {
+  gap: 5.5rem;
+}
+
+.fr-gap-11w {
+  gap: 5.5rem;
+}
+
+.fr-gap-23v {
+  gap: 5.75rem;
+}
+
+.fr-gap-24v {
+  gap: 6rem;
+}
+
+.fr-gap-12w {
+  gap: 6rem;
+}
+
+.fr-gap-25v {
+  gap: 6.25rem;
+}
+
+.fr-gap-26v {
+  gap: 6.5rem;
+}
+
+.fr-gap-13w {
+  gap: 6.5rem;
+}
+
+.fr-gap-27v {
+  gap: 6.75rem;
+}
+
+.fr-gap-28v {
+  gap: 7rem;
+}
+
+.fr-gap-14w {
+  gap: 7rem;
+}
+
+.fr-gap-29v {
+  gap: 7.25rem;
+}
+
+.fr-gap-30v {
+  gap: 7.5rem;
+}
+
+.fr-gap-15w {
+  gap: 7.5rem;
+}
+
+.fr-gap-31v {
+  gap: 7.75rem;
+}
+
+.fr-gap-32v {
+  gap: 8rem;
+}
+
+.fr-gap-16w {
+  gap: 8rem;
+}
+
+.fr-gap-0 > *, .fr-gap-0-5v > *, .fr-gap-1v > *, .fr-gap-1-5v > *, .fr-gap-2v > *, .fr-gap-1w > *, .fr-gap-3v > *, .fr-gap-4v > *, .fr-gap-2w > *, .fr-gap-5v > *, .fr-gap-6v > *, .fr-gap-3w > *, .fr-gap-7v > *, .fr-gap-8v > *, .fr-gap-4w > *, .fr-gap-9v > *, .fr-gap-10v > *, .fr-gap-5w > *, .fr-gap-11v > *, .fr-gap-12v > *, .fr-gap-6w > *, .fr-gap-13v > *, .fr-gap-14v > *, .fr-gap-7w > *, .fr-gap-15v > *, .fr-gap-16v > *, .fr-gap-8w > *, .fr-gap-17v > *, .fr-gap-18v > *, .fr-gap-9w > *, .fr-gap-19v > *, .fr-gap-20v > *, .fr-gap-10w > *, .fr-gap-21v > *, .fr-gap-22v > *, .fr-gap-11w > *, .fr-gap-23v > *, .fr-gap-24v > *, .fr-gap-12w > *, .fr-gap-25v > *, .fr-gap-26v > *, .fr-gap-13w > *, .fr-gap-27v > *, .fr-gap-28v > *, .fr-gap-14w > *, .fr-gap-29v > *, .fr-gap-30v > *, .fr-gap-15w > *, .fr-gap-31v > *, .fr-gap-32v > *, .fr-gap-16w > * {
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 36em) {
+  .fr-gap-sm-0 {
+    gap: 0;
+  }
+  .fr-gap-sm-0-5v {
+    gap: 0.125rem;
+  }
+  .fr-gap-sm-1v {
+    gap: 0.25rem;
+  }
+  .fr-gap-sm-1-5v {
+    gap: 0.375rem;
+  }
+  .fr-gap-sm-2v {
+    gap: 0.5rem;
+  }
+  .fr-gap-sm-1w {
+    gap: 0.5rem;
+  }
+  .fr-gap-sm-3v {
+    gap: 0.75rem;
+  }
+  .fr-gap-sm-4v {
+    gap: 1rem;
+  }
+  .fr-gap-sm-2w {
+    gap: 1rem;
+  }
+  .fr-gap-sm-5v {
+    gap: 1.25rem;
+  }
+  .fr-gap-sm-6v {
+    gap: 1.5rem;
+  }
+  .fr-gap-sm-3w {
+    gap: 1.5rem;
+  }
+  .fr-gap-sm-7v {
+    gap: 1.75rem;
+  }
+  .fr-gap-sm-8v {
+    gap: 2rem;
+  }
+  .fr-gap-sm-4w {
+    gap: 2rem;
+  }
+  .fr-gap-sm-9v {
+    gap: 2.25rem;
+  }
+  .fr-gap-sm-10v {
+    gap: 2.5rem;
+  }
+  .fr-gap-sm-5w {
+    gap: 2.5rem;
+  }
+  .fr-gap-sm-11v {
+    gap: 2.75rem;
+  }
+  .fr-gap-sm-12v {
+    gap: 3rem;
+  }
+  .fr-gap-sm-6w {
+    gap: 3rem;
+  }
+  .fr-gap-sm-13v {
+    gap: 3.25rem;
+  }
+  .fr-gap-sm-14v {
+    gap: 3.5rem;
+  }
+  .fr-gap-sm-7w {
+    gap: 3.5rem;
+  }
+  .fr-gap-sm-15v {
+    gap: 3.75rem;
+  }
+  .fr-gap-sm-16v {
+    gap: 4rem;
+  }
+  .fr-gap-sm-8w {
+    gap: 4rem;
+  }
+  .fr-gap-sm-17v {
+    gap: 4.25rem;
+  }
+  .fr-gap-sm-18v {
+    gap: 4.5rem;
+  }
+  .fr-gap-sm-9w {
+    gap: 4.5rem;
+  }
+  .fr-gap-sm-19v {
+    gap: 4.75rem;
+  }
+  .fr-gap-sm-20v {
+    gap: 5rem;
+  }
+  .fr-gap-sm-10w {
+    gap: 5rem;
+  }
+  .fr-gap-sm-21v {
+    gap: 5.25rem;
+  }
+  .fr-gap-sm-22v {
+    gap: 5.5rem;
+  }
+  .fr-gap-sm-11w {
+    gap: 5.5rem;
+  }
+  .fr-gap-sm-23v {
+    gap: 5.75rem;
+  }
+  .fr-gap-sm-24v {
+    gap: 6rem;
+  }
+  .fr-gap-sm-12w {
+    gap: 6rem;
+  }
+  .fr-gap-sm-25v {
+    gap: 6.25rem;
+  }
+  .fr-gap-sm-26v {
+    gap: 6.5rem;
+  }
+  .fr-gap-sm-13w {
+    gap: 6.5rem;
+  }
+  .fr-gap-sm-27v {
+    gap: 6.75rem;
+  }
+  .fr-gap-sm-28v {
+    gap: 7rem;
+  }
+  .fr-gap-sm-14w {
+    gap: 7rem;
+  }
+  .fr-gap-sm-29v {
+    gap: 7.25rem;
+  }
+  .fr-gap-sm-30v {
+    gap: 7.5rem;
+  }
+  .fr-gap-sm-15w {
+    gap: 7.5rem;
+  }
+  .fr-gap-sm-31v {
+    gap: 7.75rem;
+  }
+  .fr-gap-sm-32v {
+    gap: 8rem;
+  }
+  .fr-gap-sm-16w {
+    gap: 8rem;
+  }
+}
+@media (min-width: 48em) {
+  .fr-gap-md-0 {
+    gap: 0;
+  }
+  .fr-gap-md-0-5v {
+    gap: 0.125rem;
+  }
+  .fr-gap-md-1v {
+    gap: 0.25rem;
+  }
+  .fr-gap-md-1-5v {
+    gap: 0.375rem;
+  }
+  .fr-gap-md-2v {
+    gap: 0.5rem;
+  }
+  .fr-gap-md-1w {
+    gap: 0.5rem;
+  }
+  .fr-gap-md-3v {
+    gap: 0.75rem;
+  }
+  .fr-gap-md-4v {
+    gap: 1rem;
+  }
+  .fr-gap-md-2w {
+    gap: 1rem;
+  }
+  .fr-gap-md-5v {
+    gap: 1.25rem;
+  }
+  .fr-gap-md-6v {
+    gap: 1.5rem;
+  }
+  .fr-gap-md-3w {
+    gap: 1.5rem;
+  }
+  .fr-gap-md-7v {
+    gap: 1.75rem;
+  }
+  .fr-gap-md-8v {
+    gap: 2rem;
+  }
+  .fr-gap-md-4w {
+    gap: 2rem;
+  }
+  .fr-gap-md-9v {
+    gap: 2.25rem;
+  }
+  .fr-gap-md-10v {
+    gap: 2.5rem;
+  }
+  .fr-gap-md-5w {
+    gap: 2.5rem;
+  }
+  .fr-gap-md-11v {
+    gap: 2.75rem;
+  }
+  .fr-gap-md-12v {
+    gap: 3rem;
+  }
+  .fr-gap-md-6w {
+    gap: 3rem;
+  }
+  .fr-gap-md-13v {
+    gap: 3.25rem;
+  }
+  .fr-gap-md-14v {
+    gap: 3.5rem;
+  }
+  .fr-gap-md-7w {
+    gap: 3.5rem;
+  }
+  .fr-gap-md-15v {
+    gap: 3.75rem;
+  }
+  .fr-gap-md-16v {
+    gap: 4rem;
+  }
+  .fr-gap-md-8w {
+    gap: 4rem;
+  }
+  .fr-gap-md-17v {
+    gap: 4.25rem;
+  }
+  .fr-gap-md-18v {
+    gap: 4.5rem;
+  }
+  .fr-gap-md-9w {
+    gap: 4.5rem;
+  }
+  .fr-gap-md-19v {
+    gap: 4.75rem;
+  }
+  .fr-gap-md-20v {
+    gap: 5rem;
+  }
+  .fr-gap-md-10w {
+    gap: 5rem;
+  }
+  .fr-gap-md-21v {
+    gap: 5.25rem;
+  }
+  .fr-gap-md-22v {
+    gap: 5.5rem;
+  }
+  .fr-gap-md-11w {
+    gap: 5.5rem;
+  }
+  .fr-gap-md-23v {
+    gap: 5.75rem;
+  }
+  .fr-gap-md-24v {
+    gap: 6rem;
+  }
+  .fr-gap-md-12w {
+    gap: 6rem;
+  }
+  .fr-gap-md-25v {
+    gap: 6.25rem;
+  }
+  .fr-gap-md-26v {
+    gap: 6.5rem;
+  }
+  .fr-gap-md-13w {
+    gap: 6.5rem;
+  }
+  .fr-gap-md-27v {
+    gap: 6.75rem;
+  }
+  .fr-gap-md-28v {
+    gap: 7rem;
+  }
+  .fr-gap-md-14w {
+    gap: 7rem;
+  }
+  .fr-gap-md-29v {
+    gap: 7.25rem;
+  }
+  .fr-gap-md-30v {
+    gap: 7.5rem;
+  }
+  .fr-gap-md-15w {
+    gap: 7.5rem;
+  }
+  .fr-gap-md-31v {
+    gap: 7.75rem;
+  }
+  .fr-gap-md-32v {
+    gap: 8rem;
+  }
+  .fr-gap-md-16w {
+    gap: 8rem;
+  }
+}
+@media (min-width: 62em) {
+  .fr-gap-lg-0 {
+    gap: 0;
+  }
+  .fr-gap-lg-0-5v {
+    gap: 0.125rem;
+  }
+  .fr-gap-lg-1v {
+    gap: 0.25rem;
+  }
+  .fr-gap-lg-1-5v {
+    gap: 0.375rem;
+  }
+  .fr-gap-lg-2v {
+    gap: 0.5rem;
+  }
+  .fr-gap-lg-1w {
+    gap: 0.5rem;
+  }
+  .fr-gap-lg-3v {
+    gap: 0.75rem;
+  }
+  .fr-gap-lg-4v {
+    gap: 1rem;
+  }
+  .fr-gap-lg-2w {
+    gap: 1rem;
+  }
+  .fr-gap-lg-5v {
+    gap: 1.25rem;
+  }
+  .fr-gap-lg-6v {
+    gap: 1.5rem;
+  }
+  .fr-gap-lg-3w {
+    gap: 1.5rem;
+  }
+  .fr-gap-lg-7v {
+    gap: 1.75rem;
+  }
+  .fr-gap-lg-8v {
+    gap: 2rem;
+  }
+  .fr-gap-lg-4w {
+    gap: 2rem;
+  }
+  .fr-gap-lg-9v {
+    gap: 2.25rem;
+  }
+  .fr-gap-lg-10v {
+    gap: 2.5rem;
+  }
+  .fr-gap-lg-5w {
+    gap: 2.5rem;
+  }
+  .fr-gap-lg-11v {
+    gap: 2.75rem;
+  }
+  .fr-gap-lg-12v {
+    gap: 3rem;
+  }
+  .fr-gap-lg-6w {
+    gap: 3rem;
+  }
+  .fr-gap-lg-13v {
+    gap: 3.25rem;
+  }
+  .fr-gap-lg-14v {
+    gap: 3.5rem;
+  }
+  .fr-gap-lg-7w {
+    gap: 3.5rem;
+  }
+  .fr-gap-lg-15v {
+    gap: 3.75rem;
+  }
+  .fr-gap-lg-16v {
+    gap: 4rem;
+  }
+  .fr-gap-lg-8w {
+    gap: 4rem;
+  }
+  .fr-gap-lg-17v {
+    gap: 4.25rem;
+  }
+  .fr-gap-lg-18v {
+    gap: 4.5rem;
+  }
+  .fr-gap-lg-9w {
+    gap: 4.5rem;
+  }
+  .fr-gap-lg-19v {
+    gap: 4.75rem;
+  }
+  .fr-gap-lg-20v {
+    gap: 5rem;
+  }
+  .fr-gap-lg-10w {
+    gap: 5rem;
+  }
+  .fr-gap-lg-21v {
+    gap: 5.25rem;
+  }
+  .fr-gap-lg-22v {
+    gap: 5.5rem;
+  }
+  .fr-gap-lg-11w {
+    gap: 5.5rem;
+  }
+  .fr-gap-lg-23v {
+    gap: 5.75rem;
+  }
+  .fr-gap-lg-24v {
+    gap: 6rem;
+  }
+  .fr-gap-lg-12w {
+    gap: 6rem;
+  }
+  .fr-gap-lg-25v {
+    gap: 6.25rem;
+  }
+  .fr-gap-lg-26v {
+    gap: 6.5rem;
+  }
+  .fr-gap-lg-13w {
+    gap: 6.5rem;
+  }
+  .fr-gap-lg-27v {
+    gap: 6.75rem;
+  }
+  .fr-gap-lg-28v {
+    gap: 7rem;
+  }
+  .fr-gap-lg-14w {
+    gap: 7rem;
+  }
+  .fr-gap-lg-29v {
+    gap: 7.25rem;
+  }
+  .fr-gap-lg-30v {
+    gap: 7.5rem;
+  }
+  .fr-gap-lg-15w {
+    gap: 7.5rem;
+  }
+  .fr-gap-lg-31v {
+    gap: 7.75rem;
+  }
+  .fr-gap-lg-32v {
+    gap: 8rem;
+  }
+  .fr-gap-lg-16w {
+    gap: 8rem;
+  }
+}
+@media (min-width: 78em) {
+  .fr-gap-xl-0 {
+    gap: 0;
+  }
+  .fr-gap-xl-0-5v {
+    gap: 0.125rem;
+  }
+  .fr-gap-xl-1v {
+    gap: 0.25rem;
+  }
+  .fr-gap-xl-1-5v {
+    gap: 0.375rem;
+  }
+  .fr-gap-xl-2v {
+    gap: 0.5rem;
+  }
+  .fr-gap-xl-1w {
+    gap: 0.5rem;
+  }
+  .fr-gap-xl-3v {
+    gap: 0.75rem;
+  }
+  .fr-gap-xl-4v {
+    gap: 1rem;
+  }
+  .fr-gap-xl-2w {
+    gap: 1rem;
+  }
+  .fr-gap-xl-5v {
+    gap: 1.25rem;
+  }
+  .fr-gap-xl-6v {
+    gap: 1.5rem;
+  }
+  .fr-gap-xl-3w {
+    gap: 1.5rem;
+  }
+  .fr-gap-xl-7v {
+    gap: 1.75rem;
+  }
+  .fr-gap-xl-8v {
+    gap: 2rem;
+  }
+  .fr-gap-xl-4w {
+    gap: 2rem;
+  }
+  .fr-gap-xl-9v {
+    gap: 2.25rem;
+  }
+  .fr-gap-xl-10v {
+    gap: 2.5rem;
+  }
+  .fr-gap-xl-5w {
+    gap: 2.5rem;
+  }
+  .fr-gap-xl-11v {
+    gap: 2.75rem;
+  }
+  .fr-gap-xl-12v {
+    gap: 3rem;
+  }
+  .fr-gap-xl-6w {
+    gap: 3rem;
+  }
+  .fr-gap-xl-13v {
+    gap: 3.25rem;
+  }
+  .fr-gap-xl-14v {
+    gap: 3.5rem;
+  }
+  .fr-gap-xl-7w {
+    gap: 3.5rem;
+  }
+  .fr-gap-xl-15v {
+    gap: 3.75rem;
+  }
+  .fr-gap-xl-16v {
+    gap: 4rem;
+  }
+  .fr-gap-xl-8w {
+    gap: 4rem;
+  }
+  .fr-gap-xl-17v {
+    gap: 4.25rem;
+  }
+  .fr-gap-xl-18v {
+    gap: 4.5rem;
+  }
+  .fr-gap-xl-9w {
+    gap: 4.5rem;
+  }
+  .fr-gap-xl-19v {
+    gap: 4.75rem;
+  }
+  .fr-gap-xl-20v {
+    gap: 5rem;
+  }
+  .fr-gap-xl-10w {
+    gap: 5rem;
+  }
+  .fr-gap-xl-21v {
+    gap: 5.25rem;
+  }
+  .fr-gap-xl-22v {
+    gap: 5.5rem;
+  }
+  .fr-gap-xl-11w {
+    gap: 5.5rem;
+  }
+  .fr-gap-xl-23v {
+    gap: 5.75rem;
+  }
+  .fr-gap-xl-24v {
+    gap: 6rem;
+  }
+  .fr-gap-xl-12w {
+    gap: 6rem;
+  }
+  .fr-gap-xl-25v {
+    gap: 6.25rem;
+  }
+  .fr-gap-xl-26v {
+    gap: 6.5rem;
+  }
+  .fr-gap-xl-13w {
+    gap: 6.5rem;
+  }
+  .fr-gap-xl-27v {
+    gap: 6.75rem;
+  }
+  .fr-gap-xl-28v {
+    gap: 7rem;
+  }
+  .fr-gap-xl-14w {
+    gap: 7rem;
+  }
+  .fr-gap-xl-29v {
+    gap: 7.25rem;
+  }
+  .fr-gap-xl-30v {
+    gap: 7.5rem;
+  }
+  .fr-gap-xl-15w {
+    gap: 7.5rem;
+  }
+  .fr-gap-xl-31v {
+    gap: 7.75rem;
+  }
+  .fr-gap-xl-32v {
+    gap: 8rem;
+  }
+  .fr-gap-xl-16w {
+    gap: 8rem;
+  }
+}
+.fr-stack-0 > * + * {
+  margin-top: 0;
+}
+
+.fr-stack-0-5v > * + * {
+  margin-top: 0.125rem;
+}
+
+.fr-stack-1v > * + * {
+  margin-top: 0.25rem;
+}
+
+.fr-stack-1-5v > * + * {
+  margin-top: 0.375rem;
+}
+
+.fr-stack-2v > * + * {
+  margin-top: 0.5rem;
+}
+
+.fr-stack-1w > * + * {
+  margin-top: 0.5rem;
+}
+
+.fr-stack-3v > * + * {
+  margin-top: 0.75rem;
+}
+
+.fr-stack-4v > * + * {
+  margin-top: 1rem;
+}
+
+.fr-stack-2w > * + * {
+  margin-top: 1rem;
+}
+
+.fr-stack-5v > * + * {
+  margin-top: 1.25rem;
+}
+
+.fr-stack-6v > * + * {
+  margin-top: 1.5rem;
+}
+
+.fr-stack-3w > * + * {
+  margin-top: 1.5rem;
+}
+
+.fr-stack-7v > * + * {
+  margin-top: 1.75rem;
+}
+
+.fr-stack-8v > * + * {
+  margin-top: 2rem;
+}
+
+.fr-stack-4w > * + * {
+  margin-top: 2rem;
+}
+
+.fr-stack-9v > * + * {
+  margin-top: 2.25rem;
+}
+
+.fr-stack-10v > * + * {
+  margin-top: 2.5rem;
+}
+
+.fr-stack-5w > * + * {
+  margin-top: 2.5rem;
+}
+
+.fr-stack-11v > * + * {
+  margin-top: 2.75rem;
+}
+
+.fr-stack-12v > * + * {
+  margin-top: 3rem;
+}
+
+.fr-stack-6w > * + * {
+  margin-top: 3rem;
+}
+
+.fr-stack-13v > * + * {
+  margin-top: 3.25rem;
+}
+
+.fr-stack-14v > * + * {
+  margin-top: 3.5rem;
+}
+
+.fr-stack-7w > * + * {
+  margin-top: 3.5rem;
+}
+
+.fr-stack-15v > * + * {
+  margin-top: 3.75rem;
+}
+
+.fr-stack-16v > * + * {
+  margin-top: 4rem;
+}
+
+.fr-stack-8w > * + * {
+  margin-top: 4rem;
+}
+
+.fr-stack-17v > * + * {
+  margin-top: 4.25rem;
+}
+
+.fr-stack-18v > * + * {
+  margin-top: 4.5rem;
+}
+
+.fr-stack-9w > * + * {
+  margin-top: 4.5rem;
+}
+
+.fr-stack-19v > * + * {
+  margin-top: 4.75rem;
+}
+
+.fr-stack-20v > * + * {
+  margin-top: 5rem;
+}
+
+.fr-stack-10w > * + * {
+  margin-top: 5rem;
+}
+
+.fr-stack-21v > * + * {
+  margin-top: 5.25rem;
+}
+
+.fr-stack-22v > * + * {
+  margin-top: 5.5rem;
+}
+
+.fr-stack-11w > * + * {
+  margin-top: 5.5rem;
+}
+
+.fr-stack-23v > * + * {
+  margin-top: 5.75rem;
+}
+
+.fr-stack-24v > * + * {
+  margin-top: 6rem;
+}
+
+.fr-stack-12w > * + * {
+  margin-top: 6rem;
+}
+
+.fr-stack-25v > * + * {
+  margin-top: 6.25rem;
+}
+
+.fr-stack-26v > * + * {
+  margin-top: 6.5rem;
+}
+
+.fr-stack-13w > * + * {
+  margin-top: 6.5rem;
+}
+
+.fr-stack-27v > * + * {
+  margin-top: 6.75rem;
+}
+
+.fr-stack-28v > * + * {
+  margin-top: 7rem;
+}
+
+.fr-stack-14w > * + * {
+  margin-top: 7rem;
+}
+
+.fr-stack-29v > * + * {
+  margin-top: 7.25rem;
+}
+
+.fr-stack-30v > * + * {
+  margin-top: 7.5rem;
+}
+
+.fr-stack-15w > * + * {
+  margin-top: 7.5rem;
+}
+
+.fr-stack-31v > * + * {
+  margin-top: 7.75rem;
+}
+
+.fr-stack-32v > * + * {
+  margin-top: 8rem;
+}
+
+.fr-stack-16w > * + * {
+  margin-top: 8rem;
+}
+
+.fr-stack-0 > *, .fr-stack-0-5v > *, .fr-stack-1v > *, .fr-stack-1-5v > *, .fr-stack-2v > *, .fr-stack-1w > *, .fr-stack-3v > *, .fr-stack-4v > *, .fr-stack-2w > *, .fr-stack-5v > *, .fr-stack-6v > *, .fr-stack-3w > *, .fr-stack-7v > *, .fr-stack-8v > *, .fr-stack-4w > *, .fr-stack-9v > *, .fr-stack-10v > *, .fr-stack-5w > *, .fr-stack-11v > *, .fr-stack-12v > *, .fr-stack-6w > *, .fr-stack-13v > *, .fr-stack-14v > *, .fr-stack-7w > *, .fr-stack-15v > *, .fr-stack-16v > *, .fr-stack-8w > *, .fr-stack-17v > *, .fr-stack-18v > *, .fr-stack-9w > *, .fr-stack-19v > *, .fr-stack-20v > *, .fr-stack-10w > *, .fr-stack-21v > *, .fr-stack-22v > *, .fr-stack-11w > *, .fr-stack-23v > *, .fr-stack-24v > *, .fr-stack-12w > *, .fr-stack-25v > *, .fr-stack-26v > *, .fr-stack-13w > *, .fr-stack-27v > *, .fr-stack-28v > *, .fr-stack-14w > *, .fr-stack-29v > *, .fr-stack-30v > *, .fr-stack-15w > *, .fr-stack-31v > *, .fr-stack-32v > *, .fr-stack-16w > * {
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 36em) {
+  .fr-stack-sm-0 > * + * {
+    margin-top: 0;
+  }
+  .fr-stack-sm-0-5v > * + * {
+    margin-top: 0.125rem;
+  }
+  .fr-stack-sm-1v > * + * {
+    margin-top: 0.25rem;
+  }
+  .fr-stack-sm-1-5v > * + * {
+    margin-top: 0.375rem;
+  }
+  .fr-stack-sm-2v > * + * {
+    margin-top: 0.5rem;
+  }
+  .fr-stack-sm-1w > * + * {
+    margin-top: 0.5rem;
+  }
+  .fr-stack-sm-3v > * + * {
+    margin-top: 0.75rem;
+  }
+  .fr-stack-sm-4v > * + * {
+    margin-top: 1rem;
+  }
+  .fr-stack-sm-2w > * + * {
+    margin-top: 1rem;
+  }
+  .fr-stack-sm-5v > * + * {
+    margin-top: 1.25rem;
+  }
+  .fr-stack-sm-6v > * + * {
+    margin-top: 1.5rem;
+  }
+  .fr-stack-sm-3w > * + * {
+    margin-top: 1.5rem;
+  }
+  .fr-stack-sm-7v > * + * {
+    margin-top: 1.75rem;
+  }
+  .fr-stack-sm-8v > * + * {
+    margin-top: 2rem;
+  }
+  .fr-stack-sm-4w > * + * {
+    margin-top: 2rem;
+  }
+  .fr-stack-sm-9v > * + * {
+    margin-top: 2.25rem;
+  }
+  .fr-stack-sm-10v > * + * {
+    margin-top: 2.5rem;
+  }
+  .fr-stack-sm-5w > * + * {
+    margin-top: 2.5rem;
+  }
+  .fr-stack-sm-11v > * + * {
+    margin-top: 2.75rem;
+  }
+  .fr-stack-sm-12v > * + * {
+    margin-top: 3rem;
+  }
+  .fr-stack-sm-6w > * + * {
+    margin-top: 3rem;
+  }
+  .fr-stack-sm-13v > * + * {
+    margin-top: 3.25rem;
+  }
+  .fr-stack-sm-14v > * + * {
+    margin-top: 3.5rem;
+  }
+  .fr-stack-sm-7w > * + * {
+    margin-top: 3.5rem;
+  }
+  .fr-stack-sm-15v > * + * {
+    margin-top: 3.75rem;
+  }
+  .fr-stack-sm-16v > * + * {
+    margin-top: 4rem;
+  }
+  .fr-stack-sm-8w > * + * {
+    margin-top: 4rem;
+  }
+  .fr-stack-sm-17v > * + * {
+    margin-top: 4.25rem;
+  }
+  .fr-stack-sm-18v > * + * {
+    margin-top: 4.5rem;
+  }
+  .fr-stack-sm-9w > * + * {
+    margin-top: 4.5rem;
+  }
+  .fr-stack-sm-19v > * + * {
+    margin-top: 4.75rem;
+  }
+  .fr-stack-sm-20v > * + * {
+    margin-top: 5rem;
+  }
+  .fr-stack-sm-10w > * + * {
+    margin-top: 5rem;
+  }
+  .fr-stack-sm-21v > * + * {
+    margin-top: 5.25rem;
+  }
+  .fr-stack-sm-22v > * + * {
+    margin-top: 5.5rem;
+  }
+  .fr-stack-sm-11w > * + * {
+    margin-top: 5.5rem;
+  }
+  .fr-stack-sm-23v > * + * {
+    margin-top: 5.75rem;
+  }
+  .fr-stack-sm-24v > * + * {
+    margin-top: 6rem;
+  }
+  .fr-stack-sm-12w > * + * {
+    margin-top: 6rem;
+  }
+  .fr-stack-sm-25v > * + * {
+    margin-top: 6.25rem;
+  }
+  .fr-stack-sm-26v > * + * {
+    margin-top: 6.5rem;
+  }
+  .fr-stack-sm-13w > * + * {
+    margin-top: 6.5rem;
+  }
+  .fr-stack-sm-27v > * + * {
+    margin-top: 6.75rem;
+  }
+  .fr-stack-sm-28v > * + * {
+    margin-top: 7rem;
+  }
+  .fr-stack-sm-14w > * + * {
+    margin-top: 7rem;
+  }
+  .fr-stack-sm-29v > * + * {
+    margin-top: 7.25rem;
+  }
+  .fr-stack-sm-30v > * + * {
+    margin-top: 7.5rem;
+  }
+  .fr-stack-sm-15w > * + * {
+    margin-top: 7.5rem;
+  }
+  .fr-stack-sm-31v > * + * {
+    margin-top: 7.75rem;
+  }
+  .fr-stack-sm-32v > * + * {
+    margin-top: 8rem;
+  }
+  .fr-stack-sm-16w > * + * {
+    margin-top: 8rem;
+  }
+}
+@media (min-width: 48em) {
+  .fr-stack-md-0 > * + * {
+    margin-top: 0;
+  }
+  .fr-stack-md-0-5v > * + * {
+    margin-top: 0.125rem;
+  }
+  .fr-stack-md-1v > * + * {
+    margin-top: 0.25rem;
+  }
+  .fr-stack-md-1-5v > * + * {
+    margin-top: 0.375rem;
+  }
+  .fr-stack-md-2v > * + * {
+    margin-top: 0.5rem;
+  }
+  .fr-stack-md-1w > * + * {
+    margin-top: 0.5rem;
+  }
+  .fr-stack-md-3v > * + * {
+    margin-top: 0.75rem;
+  }
+  .fr-stack-md-4v > * + * {
+    margin-top: 1rem;
+  }
+  .fr-stack-md-2w > * + * {
+    margin-top: 1rem;
+  }
+  .fr-stack-md-5v > * + * {
+    margin-top: 1.25rem;
+  }
+  .fr-stack-md-6v > * + * {
+    margin-top: 1.5rem;
+  }
+  .fr-stack-md-3w > * + * {
+    margin-top: 1.5rem;
+  }
+  .fr-stack-md-7v > * + * {
+    margin-top: 1.75rem;
+  }
+  .fr-stack-md-8v > * + * {
+    margin-top: 2rem;
+  }
+  .fr-stack-md-4w > * + * {
+    margin-top: 2rem;
+  }
+  .fr-stack-md-9v > * + * {
+    margin-top: 2.25rem;
+  }
+  .fr-stack-md-10v > * + * {
+    margin-top: 2.5rem;
+  }
+  .fr-stack-md-5w > * + * {
+    margin-top: 2.5rem;
+  }
+  .fr-stack-md-11v > * + * {
+    margin-top: 2.75rem;
+  }
+  .fr-stack-md-12v > * + * {
+    margin-top: 3rem;
+  }
+  .fr-stack-md-6w > * + * {
+    margin-top: 3rem;
+  }
+  .fr-stack-md-13v > * + * {
+    margin-top: 3.25rem;
+  }
+  .fr-stack-md-14v > * + * {
+    margin-top: 3.5rem;
+  }
+  .fr-stack-md-7w > * + * {
+    margin-top: 3.5rem;
+  }
+  .fr-stack-md-15v > * + * {
+    margin-top: 3.75rem;
+  }
+  .fr-stack-md-16v > * + * {
+    margin-top: 4rem;
+  }
+  .fr-stack-md-8w > * + * {
+    margin-top: 4rem;
+  }
+  .fr-stack-md-17v > * + * {
+    margin-top: 4.25rem;
+  }
+  .fr-stack-md-18v > * + * {
+    margin-top: 4.5rem;
+  }
+  .fr-stack-md-9w > * + * {
+    margin-top: 4.5rem;
+  }
+  .fr-stack-md-19v > * + * {
+    margin-top: 4.75rem;
+  }
+  .fr-stack-md-20v > * + * {
+    margin-top: 5rem;
+  }
+  .fr-stack-md-10w > * + * {
+    margin-top: 5rem;
+  }
+  .fr-stack-md-21v > * + * {
+    margin-top: 5.25rem;
+  }
+  .fr-stack-md-22v > * + * {
+    margin-top: 5.5rem;
+  }
+  .fr-stack-md-11w > * + * {
+    margin-top: 5.5rem;
+  }
+  .fr-stack-md-23v > * + * {
+    margin-top: 5.75rem;
+  }
+  .fr-stack-md-24v > * + * {
+    margin-top: 6rem;
+  }
+  .fr-stack-md-12w > * + * {
+    margin-top: 6rem;
+  }
+  .fr-stack-md-25v > * + * {
+    margin-top: 6.25rem;
+  }
+  .fr-stack-md-26v > * + * {
+    margin-top: 6.5rem;
+  }
+  .fr-stack-md-13w > * + * {
+    margin-top: 6.5rem;
+  }
+  .fr-stack-md-27v > * + * {
+    margin-top: 6.75rem;
+  }
+  .fr-stack-md-28v > * + * {
+    margin-top: 7rem;
+  }
+  .fr-stack-md-14w > * + * {
+    margin-top: 7rem;
+  }
+  .fr-stack-md-29v > * + * {
+    margin-top: 7.25rem;
+  }
+  .fr-stack-md-30v > * + * {
+    margin-top: 7.5rem;
+  }
+  .fr-stack-md-15w > * + * {
+    margin-top: 7.5rem;
+  }
+  .fr-stack-md-31v > * + * {
+    margin-top: 7.75rem;
+  }
+  .fr-stack-md-32v > * + * {
+    margin-top: 8rem;
+  }
+  .fr-stack-md-16w > * + * {
+    margin-top: 8rem;
+  }
+}
+@media (min-width: 62em) {
+  .fr-stack-lg-0 > * + * {
+    margin-top: 0;
+  }
+  .fr-stack-lg-0-5v > * + * {
+    margin-top: 0.125rem;
+  }
+  .fr-stack-lg-1v > * + * {
+    margin-top: 0.25rem;
+  }
+  .fr-stack-lg-1-5v > * + * {
+    margin-top: 0.375rem;
+  }
+  .fr-stack-lg-2v > * + * {
+    margin-top: 0.5rem;
+  }
+  .fr-stack-lg-1w > * + * {
+    margin-top: 0.5rem;
+  }
+  .fr-stack-lg-3v > * + * {
+    margin-top: 0.75rem;
+  }
+  .fr-stack-lg-4v > * + * {
+    margin-top: 1rem;
+  }
+  .fr-stack-lg-2w > * + * {
+    margin-top: 1rem;
+  }
+  .fr-stack-lg-5v > * + * {
+    margin-top: 1.25rem;
+  }
+  .fr-stack-lg-6v > * + * {
+    margin-top: 1.5rem;
+  }
+  .fr-stack-lg-3w > * + * {
+    margin-top: 1.5rem;
+  }
+  .fr-stack-lg-7v > * + * {
+    margin-top: 1.75rem;
+  }
+  .fr-stack-lg-8v > * + * {
+    margin-top: 2rem;
+  }
+  .fr-stack-lg-4w > * + * {
+    margin-top: 2rem;
+  }
+  .fr-stack-lg-9v > * + * {
+    margin-top: 2.25rem;
+  }
+  .fr-stack-lg-10v > * + * {
+    margin-top: 2.5rem;
+  }
+  .fr-stack-lg-5w > * + * {
+    margin-top: 2.5rem;
+  }
+  .fr-stack-lg-11v > * + * {
+    margin-top: 2.75rem;
+  }
+  .fr-stack-lg-12v > * + * {
+    margin-top: 3rem;
+  }
+  .fr-stack-lg-6w > * + * {
+    margin-top: 3rem;
+  }
+  .fr-stack-lg-13v > * + * {
+    margin-top: 3.25rem;
+  }
+  .fr-stack-lg-14v > * + * {
+    margin-top: 3.5rem;
+  }
+  .fr-stack-lg-7w > * + * {
+    margin-top: 3.5rem;
+  }
+  .fr-stack-lg-15v > * + * {
+    margin-top: 3.75rem;
+  }
+  .fr-stack-lg-16v > * + * {
+    margin-top: 4rem;
+  }
+  .fr-stack-lg-8w > * + * {
+    margin-top: 4rem;
+  }
+  .fr-stack-lg-17v > * + * {
+    margin-top: 4.25rem;
+  }
+  .fr-stack-lg-18v > * + * {
+    margin-top: 4.5rem;
+  }
+  .fr-stack-lg-9w > * + * {
+    margin-top: 4.5rem;
+  }
+  .fr-stack-lg-19v > * + * {
+    margin-top: 4.75rem;
+  }
+  .fr-stack-lg-20v > * + * {
+    margin-top: 5rem;
+  }
+  .fr-stack-lg-10w > * + * {
+    margin-top: 5rem;
+  }
+  .fr-stack-lg-21v > * + * {
+    margin-top: 5.25rem;
+  }
+  .fr-stack-lg-22v > * + * {
+    margin-top: 5.5rem;
+  }
+  .fr-stack-lg-11w > * + * {
+    margin-top: 5.5rem;
+  }
+  .fr-stack-lg-23v > * + * {
+    margin-top: 5.75rem;
+  }
+  .fr-stack-lg-24v > * + * {
+    margin-top: 6rem;
+  }
+  .fr-stack-lg-12w > * + * {
+    margin-top: 6rem;
+  }
+  .fr-stack-lg-25v > * + * {
+    margin-top: 6.25rem;
+  }
+  .fr-stack-lg-26v > * + * {
+    margin-top: 6.5rem;
+  }
+  .fr-stack-lg-13w > * + * {
+    margin-top: 6.5rem;
+  }
+  .fr-stack-lg-27v > * + * {
+    margin-top: 6.75rem;
+  }
+  .fr-stack-lg-28v > * + * {
+    margin-top: 7rem;
+  }
+  .fr-stack-lg-14w > * + * {
+    margin-top: 7rem;
+  }
+  .fr-stack-lg-29v > * + * {
+    margin-top: 7.25rem;
+  }
+  .fr-stack-lg-30v > * + * {
+    margin-top: 7.5rem;
+  }
+  .fr-stack-lg-15w > * + * {
+    margin-top: 7.5rem;
+  }
+  .fr-stack-lg-31v > * + * {
+    margin-top: 7.75rem;
+  }
+  .fr-stack-lg-32v > * + * {
+    margin-top: 8rem;
+  }
+  .fr-stack-lg-16w > * + * {
+    margin-top: 8rem;
+  }
+}
+@media (min-width: 78em) {
+  .fr-stack-xl-0 > * + * {
+    margin-top: 0;
+  }
+  .fr-stack-xl-0-5v > * + * {
+    margin-top: 0.125rem;
+  }
+  .fr-stack-xl-1v > * + * {
+    margin-top: 0.25rem;
+  }
+  .fr-stack-xl-1-5v > * + * {
+    margin-top: 0.375rem;
+  }
+  .fr-stack-xl-2v > * + * {
+    margin-top: 0.5rem;
+  }
+  .fr-stack-xl-1w > * + * {
+    margin-top: 0.5rem;
+  }
+  .fr-stack-xl-3v > * + * {
+    margin-top: 0.75rem;
+  }
+  .fr-stack-xl-4v > * + * {
+    margin-top: 1rem;
+  }
+  .fr-stack-xl-2w > * + * {
+    margin-top: 1rem;
+  }
+  .fr-stack-xl-5v > * + * {
+    margin-top: 1.25rem;
+  }
+  .fr-stack-xl-6v > * + * {
+    margin-top: 1.5rem;
+  }
+  .fr-stack-xl-3w > * + * {
+    margin-top: 1.5rem;
+  }
+  .fr-stack-xl-7v > * + * {
+    margin-top: 1.75rem;
+  }
+  .fr-stack-xl-8v > * + * {
+    margin-top: 2rem;
+  }
+  .fr-stack-xl-4w > * + * {
+    margin-top: 2rem;
+  }
+  .fr-stack-xl-9v > * + * {
+    margin-top: 2.25rem;
+  }
+  .fr-stack-xl-10v > * + * {
+    margin-top: 2.5rem;
+  }
+  .fr-stack-xl-5w > * + * {
+    margin-top: 2.5rem;
+  }
+  .fr-stack-xl-11v > * + * {
+    margin-top: 2.75rem;
+  }
+  .fr-stack-xl-12v > * + * {
+    margin-top: 3rem;
+  }
+  .fr-stack-xl-6w > * + * {
+    margin-top: 3rem;
+  }
+  .fr-stack-xl-13v > * + * {
+    margin-top: 3.25rem;
+  }
+  .fr-stack-xl-14v > * + * {
+    margin-top: 3.5rem;
+  }
+  .fr-stack-xl-7w > * + * {
+    margin-top: 3.5rem;
+  }
+  .fr-stack-xl-15v > * + * {
+    margin-top: 3.75rem;
+  }
+  .fr-stack-xl-16v > * + * {
+    margin-top: 4rem;
+  }
+  .fr-stack-xl-8w > * + * {
+    margin-top: 4rem;
+  }
+  .fr-stack-xl-17v > * + * {
+    margin-top: 4.25rem;
+  }
+  .fr-stack-xl-18v > * + * {
+    margin-top: 4.5rem;
+  }
+  .fr-stack-xl-9w > * + * {
+    margin-top: 4.5rem;
+  }
+  .fr-stack-xl-19v > * + * {
+    margin-top: 4.75rem;
+  }
+  .fr-stack-xl-20v > * + * {
+    margin-top: 5rem;
+  }
+  .fr-stack-xl-10w > * + * {
+    margin-top: 5rem;
+  }
+  .fr-stack-xl-21v > * + * {
+    margin-top: 5.25rem;
+  }
+  .fr-stack-xl-22v > * + * {
+    margin-top: 5.5rem;
+  }
+  .fr-stack-xl-11w > * + * {
+    margin-top: 5.5rem;
+  }
+  .fr-stack-xl-23v > * + * {
+    margin-top: 5.75rem;
+  }
+  .fr-stack-xl-24v > * + * {
+    margin-top: 6rem;
+  }
+  .fr-stack-xl-12w > * + * {
+    margin-top: 6rem;
+  }
+  .fr-stack-xl-25v > * + * {
+    margin-top: 6.25rem;
+  }
+  .fr-stack-xl-26v > * + * {
+    margin-top: 6.5rem;
+  }
+  .fr-stack-xl-13w > * + * {
+    margin-top: 6.5rem;
+  }
+  .fr-stack-xl-27v > * + * {
+    margin-top: 6.75rem;
+  }
+  .fr-stack-xl-28v > * + * {
+    margin-top: 7rem;
+  }
+  .fr-stack-xl-14w > * + * {
+    margin-top: 7rem;
+  }
+  .fr-stack-xl-29v > * + * {
+    margin-top: 7.25rem;
+  }
+  .fr-stack-xl-30v > * + * {
+    margin-top: 7.5rem;
+  }
+  .fr-stack-xl-15w > * + * {
+    margin-top: 7.5rem;
+  }
+  .fr-stack-xl-31v > * + * {
+    margin-top: 7.75rem;
+  }
+  .fr-stack-xl-32v > * + * {
+    margin-top: 8rem;
+  }
+  .fr-stack-xl-16w > * + * {
+    margin-top: 8rem;
+  }
+}
+
+/*# sourceMappingURL=dsfr-spacing-utils.css.map */

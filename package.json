@@ -1,0 +1,15 @@
+{
+  "name": "dsfr-utils",
+  "version": "0.0.0",
+  "private": true,
+  "description": "DSFR utilities - monorepo for DSFR tools and VS Code extensions",
+  "scripts": {
+    "build": "pnpm -r build",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "release": "pnpm build && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.0"
+  }
+}

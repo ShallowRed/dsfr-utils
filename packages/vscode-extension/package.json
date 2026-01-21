@@ -1,0 +1,153 @@
+{
+  "name": "dsfr-intellisense",
+  "displayName": "DSFR IntelliSense",
+  "description": "IntelliSense for DSFR (Système de Design de l'État) CSS classes in HTML, Django, React and more",
+  "version": "0.1.2",
+  "publisher": "Shallowred",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "keywords": [
+    "dsfr",
+    "css",
+    "autocomplete",
+    "intellisense",
+    "html",
+    "django",
+    "react",
+    "design-system",
+    "french",
+    "gouvernement"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shallowred/dsfr-utils",
+    "directory": "packages/vscode-extension"
+  },
+  "activationEvents": [
+    "onLanguage:html",
+    "onLanguage:django-html",
+    "onLanguage:jinja-html",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescriptreact",
+    "onLanguage:vue"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "DSFR IntelliSense",
+      "properties": {
+        "dsfrIntellisense.classCategories": {
+          "type": "object",
+          "default": {
+            "spacingMargin": true,
+            "spacingPadding": true,
+            "spacingGap": false,
+            "spacingStack": false,
+            "grid": false,
+            "typography": false,
+            "colors": false,
+            "utilities": false,
+            "allClasses": false
+          },
+          "description": "Enable/disable specific DSFR class categories",
+          "properties": {
+            "spacingMargin": {
+              "type": "boolean",
+              "description": "Include margin classes (fr-m-*, fr-mt-*, fr-mb-*, fr-ml-*, fr-mr-*, fr-mx-*, fr-my-*)"
+            },
+            "spacingPadding": {
+              "type": "boolean",
+              "description": "Include padding classes (fr-p-*, fr-pt-*, fr-pb-*, fr-pl-*, fr-pr-*, fr-px-*, fr-py-*)"
+            },
+            "spacingGap": {
+              "type": "boolean",
+              "description": "Include gap classes (fr-gap-*)"
+            },
+            "spacingStack": {
+              "type": "boolean",
+              "description": "Include stack classes (fr-stack-*)"
+            },
+            "grid": {
+              "type": "boolean",
+              "description": "Include grid classes (fr-grid-*, fr-col-*)"
+            },
+            "typography": {
+              "type": "boolean",
+              "description": "Include typography classes (fr-text-*, fr-h*)"
+            },
+            "colors": {
+              "type": "boolean",
+              "description": "Include color classes (fr-background-*, fr-text-label-*)"
+            },
+            "utilities": {
+              "type": "boolean",
+              "description": "Include utility classes (fr-hidden, fr-displayed, etc.)"
+            },
+            "allClasses": {
+              "type": "boolean",
+              "description": "Include ALL DSFR classes (overrides other settings)"
+            }
+          }
+        },
+        "dsfrIntellisense.htmlLanguages": {
+          "type": "array",
+          "default": [
+            "html",
+            "django-html",
+            "jinja",
+            "jinja-html",
+            "blade",
+            "ejs",
+            "erb",
+            "handlebars",
+            "twig",
+            "nunjucks",
+            "liquid"
+          ],
+          "description": "Language modes that support HTML class attribute"
+        },
+        "dsfrIntellisense.jsxLanguages": {
+          "type": "array",
+          "default": [
+            "javascriptreact",
+            "typescriptreact",
+            "javascript",
+            "typescript"
+          ],
+          "description": "Language modes that support React className attribute"
+        },
+        "dsfrIntellisense.vueLanguages": {
+          "type": "array",
+          "default": [
+            "vue"
+          ],
+          "description": "Language modes for Vue files"
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "dsfrIntellisense.reloadClasses",
+        "title": "DSFR: Reload CSS Classes"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile",
+    "package": "vsce package --allow-missing-repository --skip-license",
+    "build": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "@vscode/vsce": "^2.22.0",
+    "typescript": "^5.3.0"
+  }
+}
